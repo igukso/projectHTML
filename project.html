@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>BookWorld — книжный магазин</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        section {
+            padding: 80px 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .hero {
+            height: 100vh;
+            background: linear-gradient(120deg, #7c3aed, #a78bfa);
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 35px;
+            background: #22c55e;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #f9fafb;
+            padding: 30px;
+            border-radius: 12px;
+            width: 260px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #4c1d95;
+        }
+
+        .price {
+            font-size: 22px;
+            color: #7c3aed;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        form {
+            max-width: 400px;
+            margin: 30px auto 0;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input {
+            padding: 12px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="container">
+        <h1>BookWorld</h1>
+        <p>Лучшие книги для души, учебы и вдохновения</p>
+        <a href="#catalog" class="btn">Перейти в каталог</a>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>О нашем магазине</h2>
+        <p>
+            BookWorld — это современный книжный магазин, где вы найдете
+            художественную литературу, учебники, бизнес-книги и детские издания.
+        </p>
+    </div>
+</section>
+
+<section id="catalog">
+    <div class="container">
+        <h2>Популярные жанры</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Художественная литература</h3>
+                <p>Романы, рассказы, классика</p>
+            </div>
+            <div class="card">
+                <h3>Образование</h3>
+                <p>Учебники и пособия</p>
+            </div>
+            <div class="card">
+                <h3>Детские книги</h3>
+                <p>Сказки и развивающие книги</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Специальные предложения</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Книга месяца</h3>
+                <p>Скидка 30%</p>
+                <p class="price">от 490 ₽</p>
+            </div>
+            <div class="card">
+                <h3>Комплект для учебы</h3>
+                <p>3 книги по цене 2</p>
+                <p class="price">1 200 ₽</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Подписаться на новости</h2>
+        <p>Получайте информацию о новинках и скидках</p>
+        <form>
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="email" placeholder="Email" required>
+            <button class="btn" type="submit">Подписаться</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 BookWorld — книжный магазин</p>
+    <p>Игумнова Яна 2Р1.24</p>
+</footer>
+
+</body>
+</html>
